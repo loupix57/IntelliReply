@@ -1,0 +1,20 @@
+# Cursor Rules - CryptoSpreadEdge
+
+- Terminal
+  - Toujours vérifier que l'environnement conda approprié est activé avant d'exécuter des commandes liées aux tests, au lancement d'apps ou aux scripts.
+  - Environnement par défaut pour le dev: `intellireply`.
+  - Sous Windows PowerShell, activer avec: `conda activate intellireply`.
+  - Si l'environnement n'est pas actif, l'activer d'abord, puis relancer la commande.
+  - Interdire l'utilisation des opérateurs de pipe (|) et des chaînages conditionnels (&&) dans les commandes. Exécuter les commandes séparément.
+
+- Tests
+  - Avant d'exécuter `pytest`, s'assurer que `intellireply` est actif.
+  - Préférer `pytest tests/unit`, `pytest tests/integration`, `pytest tests/e2e` selon le scope
+
+- Git
+  - Messages de commit en français, style Conventional Commits si possible.
+  - Messages courts, clairs, orientés impact.
+
+- Style de réponse
+  - Répondre en français, ton naturel et direct.
+  - Apostrophes droites seulement ('). Pas de tirets cadratins.

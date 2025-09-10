@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.dist-info/
+
+# Environnements
+.venv/
+venv/
+.env
+.env.*
+
+# Outils/IDE
+.vscode/
+.idea/
+
+# Builds
+build/
+dist/
+.eggs/
+
+# Tests
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Données locales
+.intellireply/
+messages/
+
+# OS
+.DS_Store
+Thumbs.db
